@@ -1,0 +1,66 @@
+/* Importing Google fonts */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+*{
+    font-family: "Fredoka", sans-serif;
+}
+
+
+.navbar ul{
+    list-style-type: none;
+    background-color: #b1d5db;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+}
+.navbar a{
+    color: #1d6c7b;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+.navbar a:hover{
+    background-color: #9bbec4;
+    border: 3px solid #1d6c7b ;
+    border-radius: 5px;
+}
+.navbar li{
+    float: right;
+    margin-right: 20px;
+    padding-right: 20px;
+}
+
+
+body{
+    margin: 0px;
+}
+main{
+    margin: 40px;
+}
+h1{
+    text-align: center;
+}
+
+
+*{
+    box-sizing: border-box;
+}
+.column{
+    float: left;
+    width: 33.33%;
+    padding: 5px;
+}
+.main{
+    padding-left: 100px;
+    padding-right: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+}
+
+img{
+    border: 5px solid #1d6c7b;
+    border-radius: 5px;
+}
+

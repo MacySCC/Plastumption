@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Plastumption</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+       .img_center
+        {
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            max-width: 70%;
+        }
+        
+    </style>
+
+
+</head>
+<body style="background-color: #b1d5db;">
+
+
+    <style>
+
+        .navdiv{
+            display: flex; 
+            align-items: center; 
+            justify-content: space-between;
+            margin-left: 40px;
+            padding: 5px;
+        }
+
+        .center{
+            text-align: center;
+            margin: 70px;
+        } 
+
+        .container{
+            display: flex;
+            gap: 20px;
+            padding: 5px;
+            background-color: #1d6c7b;
+            border: 3px solid #b1d5db;
+            border-radius: 10px;
+            max-width: 95%;
+            margin: 35px;
+        }
+
+        .text{
+           display: right;
+           margin-left: 30px;
+           margin-right: 30px;
+           margin: 10px;
+           padding: 10px;
+        }
+
+        img{
+            height: 350px;
+            margin: 10px;
+            border: 3px solid #b1d5db;
+            border-radius: 5px;
+            margin-top: 47px;
+            margin-left: 15px;
+        }
+
+        .land{
+            display: flex;
+            flex-direction: row-reverse;
+            gap: 20px;
+            padding: 5px;
+            background-color: #b1d5db;
+            border: 3px solid #1d6c7b;
+            border-radius: 10px;
+            width: 1280px;
+            margin: 0 auto;
+        }
+
+        .info_a{
+            display: flex;
+            flex-wrap: wrap;
+            margin-left: 30px;
+            margin-right: 30px;
+            margin: 10px;
+            padding: 10px; 
+        }
+
+        .img_land{
+            width: 514px;
+            height: 350px;
+            border: 3px solid #1d6c7b;
+            border-radius: 5px;
+            margin-top: 68px;
+            margin-bottom: 10px;
+            margin-right: 15px;
+        }
+
+        .water{
+            display: flex;
+            gap: 20px;
+            padding: 10px;
+            background-color: #1d6c7b;
+            border: 3px solid #b1d5db;
+            border-radius: 10px;
+            width: 95%;
+            margin-left: 35px;
+            justify-content: space-around;
+        }
+
+        .info_b{
+            display: right;
+            margin-left: 30px;
+            margin-right: 30px;
+            margin: 10px;
+            padding-right: 10px;
+        }
+
+        .img_water{
+            width: 514px;
+            height: 350px;
+            border: 3px solid #b1d5db;
+            border-radius: 5px;
+            margin-top: 65px;
+            margin-left: 15px;
+        }
+
+        .lifespans{                
+            display: flex;          
+            flex-wrap: wrap;       
+            justify-content: center; 
+            gap: 25px;              
+            padding: 20px;
+        }
+
+        .info-plastic{
+            cursor: pointer;
+            border: 1px solid #1d6c7b;
+            background: #b1d5db;
+            padding: 20px;
+            border-radius: 12px;
+            transition: all 0.17s ease;
+            overflow: hidden;
+            width: calc(33.33% - 25px); 
+            box-sizing: border-box;
+            color: #1d6c7b;
+            height: 150px;
+    }
+
+        .extra-content{
+            max-height: 0;
+            opacity: 0;
+            transition: all 0.5s ease;
+            margin-top: 0;
+            color: #002d5b;
+            line-height: 1.6;
+            border-top: 1px solid transparent;
+            background: #b1d5db;
+            color: #1d6c7b;
+            overflow: hidden;
+        }
+
+        .info-plastic:hover{
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border-color: #1e90ff;
+            height: auto;
+        }
+
+       .info-plastic:hover .extra-content{
+            max-height: 500px;
+            opacity: 1;
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+
+        .footer{
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #1d6c7b;
+            color: #b1d5db;
+            height: 100px;
+            margin: 0;
+        }
+
+    </style>
+
+    <nav class="navbar">
+    <div class="navdiv">
+    <div class="WebsiteName"><h1 style="color: #1d6c7b;">Plastumption</h1></div>
+        <ul>
+            <li><a href="home.html"><b>Home</b></a></li>
+            <li><a href="about.html"><b>About</b></a></li>
+            <li><a href="solutions.html"><b>Solutions</b></a></li>
+            <li><a href="services.html"><b>Services</b></a></li>
+        </ul>
+    </div>
+    </nav>
+
+
+    <br><br>
+
+    <main>
+        <h2 class="center" style="font-size: 45px; color: #1d6c7b;">WHAT 'PLASTUMPTION' IS ALL ABOUT :</h2>
+        <p class="center" style="font-size: 28px; color: #1d6c7b; transform: translateY(-25px);">Plastumption is all about spreading awareness on plastic consumption/pollution and the effects it has on our world. This website is specifically made for its main purpose which is to give information on plastic consumption and pollution, while also giving users simple solutions or actions they can take to lessen the amount of plastic we consume.</p>
+    </main>
+
+    <hr style="border-top: 2px solid #1d6c7b; width: 1000px; transform: translateY(-20px);">
+
+    <div class="container">
+        <img src="c:\Users\macy.oamil\Pictures\Capture2.PNG" 
+        alt="Plastumption, Plastic Consumption 2">
+    <div class="text">
+        <h1 style="font-size: 35px; color: #b1d5db;">PLASTIC CONSUMPTION AND POLLUTION</h1>
+        <p1 style="font-size: 17px; color: #b1d5db;">As of currently, it is no doubt a familiar sight when we see plastic engulf our surroundings. Plastic is both easy and cheap to make, which makes our use of plastic grow at a significant rate, this being known as plastic consumption. With the increasing growth of plastic waste being produced in such a rapid time frame, garbage disposal infrastructures around the world can’t keep up collecting and recycling all the waste that is being thrown away. This leads to a huge majority of plastic being mismanaged and is why most of the plastic we dispose of ends up in places they shouldn’t be in like natural ecosystems, oceans, rivers, lakes, and soil, this issue labeled as plastic pollution.<br><br>
+        Definition :<br>
+        Plastic Consumption : Is the total quantity of plastic materials being used by individuals, industries, or societies.<br>
+        Plastic Pollution : Is the amassing of plastic objects and particles in our earth’s environment that heavily impacts wildlife, humans, and nature.</p1>
+    </div>
+    </div>
+
+
+    <br>
+    
+    <div class="land">
+        <div>
+        <img class="img_land" src="c:\Users\macy.oamil\Pictures\Capture3.PNG"
+        alt="Plastumption, Plastic Consumption 3">
+     </div>
+    <div>
+    <div class="info_a">
+        <h1 style="font-size: 35px; color: #1d6c7b;">PLASTIC POLLUTION ON LAND</h1>
+        <p1 style="font-size: 17px; color: #1d6c7b;">We know that when disposed plastic is being collected, a huge majority of this lands in landfills. In consequence, there are major risks to not only the earth’s environment, but also to the things living in it. To begin with, mishandled plastic in our soil can lead to soil degradation where plastic changes the soil structure by reducing its ability to absorb water which affects plant growth and nutrition intake. Mismanaged plastic also results in soil contamination where plastic releases harmful chemicals like phthalates and bisphenols into the soil. This gives rise to serious health risks for us individuals and other organisms that consume agricultural produce. Microplastics and harmful chemicals also leach into groundwater contaminating some of the water we drink where studies have shown that plastic can be found in a huge majority of tap water, contaminating 83% of the global drinking water. Circling back to the subject, when piles of plastic are settled in one open place like a landfill, they are especially vulnerable and exposed to natural disasters like severe winds, storms, and floods resulting in plastic scattering everywhere which causes even more issues. Problems such as drainage systems being clogged leading to floods, wildlife confusing plastic debris as food resulting in health complications or death, disrupting or destroying natural habitats, and so on.</p1>
+    </div>    
+    </div>
+    </div>
+    
+
+    <br><br><br>
+
+    <div class="water">
+        <div>
+        <img class="img_water" src="c:\Users\macy.oamil\Pictures\Capture1.PNG" 
+        alt="Plastumption, Plastic Consumption 1">
+    </div>
+    <div>
+    <div class="info_b">
+        <h1 style="font-size: 35px; color: #b1d5db;">PLASTIC POLLUTION ON WATER</h1>
+        <p1 style="font-size: 17px; color: #b1d5db;">There are around 11 million tonnes of plastic ending up in our oceans per year, and because of this, there are huge consequences that surface. To start off, about 100 million marine animals die each year due to plastic either through consumption which fills up their stomach and ultimately leads to starvation, or being tangled in it leading to suffocation. Plastic also leads to the destruction of natural marine habitats which could be through things such as water contamination where micro and nano plastics turn into toxic particles. Plastic could also potentially be used as a source of transportation for invasive species like barnacles, algae or crabs that disrupt ecological balances. Another way plastic harms our marine life could be through physical smothering or damage such as abandoned fishing material settling on the sea floor which could destroy coral reefs and seagrass beds, or plastic bags that cover sunlight preventing photosynthesis for marine plants. Furthermore, since plastic takes a hundred or more years to decompose, it mostly persists and accumulates in its undesignated spot until it is eventually interfered with, for example, the “Great Pacific Garbage Patch”. Overall the biggest problem with plastic accumulating in the ocean would mean a majority of these plastics will end up in the ocean floor which most likely will not bring an end to the problems it causes, and though we know plastic will decompose at some point, it is important to keep in mind that most plastics never fully biodegrade.</p1>
+    </div>
+    </div>
+    </div>
+
+    <hr style="border-top: 2px solid #1d6c7b; width: 1000px; transform: translateY(30px); ">
+   
+    <h2 style="display: flex; text-align: center; align-items: center; justify-content: center; color: #185663; font-size: 40px; transform: translateY(40px);">Lifespan of Plastics!</h2>
+
+    <br><br>
+
+    <div class="lifespans">
+        <div class="info-plastic"><h3>Plastic Bag</h3><p>5 billion to 5 trillion plastic bags globally used in a year.</p>
+        <div class="extra-content"><p><b>Average Lifespan:</b> 10-20 years</p><p><b>Average Usage Time:</b> 12 minutes</p> </div></div>
+        <div class="info-plastic"><h3>Plastic Water Bottle</h3><p>480-500 billion plastic water bottles globally used in a year.</p>
+        <div class="extra-content"><p><b>Average Lifespan:</b> 450 years</p><p><b>Average Usage Time:</b> 12-15 minutes</p></div></div>
+        <div class="info-plastic"><h3>Plastic Toothbrush</h3><p>4 billion plastic toothbrushes used in a year.</p>
+        <div class="extra-content"><p><b>Average Lifespan:</b> 500 years</p><p><b>Average Usage Time:</b> 3-4 months (Recommended)</div></div>
+        <div class="info-plastic"><h3>Plastic Straws</h3><p>Billions of plastic straws are used in a year.<br>(No definite value stated)</p>
+        <div class="extra-content"><p><b>Average Lifespan:</b> 200 years</p><p><b>Average Usage Time:</b> 5-20 minutes</p></div></div>
+        <div class="info-plastic"><h3>Coffee Cup</h3><p>500 billion coffee cups used in a year.</p>
+        <div class="extra-content"><p><b>Average Lifespan:</b> 30 years</p><p><b>Average Usage Time:</b> 15 minutes</p></div></div>
+        <div class="info-plastic"><h3>Coffee Pod</h3><p>20 billion plastic coffee pods are used annually.</p>
+        <div class="extra-content"><p><b>Average Lifespan:</b> 500 years</p><p><b>Average Usage Time:</b> 1-3 minutes</p></div></div>
+    </div>
+
+    <hr style="border-top: 2px solid #1d6c7b; width: 1000px; transform: translateY(30px); ">
+   
+    <br><br><br>
+
+    <p class="footer" style="font-size: 20px;">Get in contact - Gmail : macy.oamil@stcatherinescollege.school.nz</p>
+
+
+
+</body>
+</html>
